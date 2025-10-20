@@ -1,0 +1,9 @@
+Je veux que tu me guide a coder tout cela etape par etape, dont une reponse pour chaque etape dont une etape avec teste et ensuite on continue et ainsi de suite, dont les bibliotheques que nous allons utilisée sont: numpy, matplotlib, faker.
+1. Créer un jeu de données avec faker. 
+2. Créer l'ossature du programme
+3. Valider le modèle
+4. Prédire
+5. Vérifier si Somme des résidus = 0
+6. Représentation graphique
+7. Rechercher les points atypiques ou aberrants à supprimer du jeu de données
+8. Recalculer et comparer les résultats avec ls anciens
